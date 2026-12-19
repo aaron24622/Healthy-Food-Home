@@ -1,0 +1,20 @@
+Welcome to Node.js v24.22.1.
+Type ".help" for more information.
+>
+> En ''Healthy Food Home'' nos preocupa tu bienestar corporal, mental y emocional. Por eso, te ofreceremos dos sesiones mensuales con una experta en psicología y dietética a 20€ durante 2 horas donde podrás evaluar tu evolución desde que comenzaste con nosotros, valorar si te resulta eficaz y, si no, encontrar una alternativa>
+> Nuestra misión, en el ámbito psicológico, es hacerte aumentar la autoestima y que llegues a aceptarte, tal y como eres.
+Nuestra misión, en el ámbito psicológico, es hacerte aumentar la autoestima y que llegues a aceptarte, tal y como eres.
+        ^^^^^^
+
+Uncaught SyntaxError: Unexpected identifier 'misión'
+> Nuestra visión es ser la aplicación pionera lider mundial en ofrecer, de manera íntegra y real, un servicio psicológico en línea por una experta en psicología y dietética, a un precio accesible combinado con una Inteligencia Artificial, hecha a medida para ti, capaz de diseñarte recetas de cocina saludables para tu diea.
+Nuestra visión es ser la aplicación pionera lider mundial en ofrecer, de manera íntegra y real, un servicio psicológico en línea por una experta en psicología y dietética, a un precio accesible combinado con una Inteligencia Artificial, hecha a medida para ti, capaz de diseñarte recetas de cocina saludables para tu diea.
+        ^^^^^^
+
+Uncaught SyntaxError: Unexpected identifier 'visión'
+> Nuestra visión es ser la aplicación pionera lider mundial en ofrecer, de manera íntegra y real, un servicio psicológico en línea por una experta en psicología y dietética, a un precio accesible combinado con una Inteligencia Artificial, hecha a medida para ti, capaz de diseñarte recetas de cocina saludables para tu dieta.
+Nuestra visión es ser la aplicación pionera lider mundial en ofrecer, de manera íntegra y real, un servicio psicológico en línea por una experta en psicología y dietética, a un precio accesible combinado con una Inteligencia Artificial, hecha a medida para ti, capaz de diseñarte recetas de cocina saludables para tu dieta.
+        ^^^^^^
+
+Uncaught SyntaxError: Unexpected identifier 'visión'
+> Nuestros valores son el compromiso, inculcar el cocinar saludable y enseñar el autocuidado.
